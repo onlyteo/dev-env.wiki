@@ -2,7 +2,7 @@
 These pages contain recipes for installing and configuring development tools in your Linux environment.
 
 ## Shell and terminal
-* **[Shell-Utilities](/Shell-Utilities)**
+* **[Shell-Utilities](Shell-Utilities)**
 
 ## Development runtimes
 
