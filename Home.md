@@ -15,7 +15,8 @@ These pages contain recipes for installing and configuring development tools in 
 4. **[Kubernetes Utilities](Kubernetes-Utilities)** - Setup of Kubernetes utilities
 
 ## Editors and IDEs
-1. **[Sublime](Sublime)** - Setup of Sublime Text Editor
-2. **[VS Code](VS-Code)** - Setup of Visual Studio Code
-3. **[IntelliJ](IntelliJ)** - Setup of JetBrains IntelliJ IDEA
-4. **[Insomnia](Insomnia)** - Setup of Kong Insomnia REST Client
+1. **[NeoVim](NeoVim)** - Setup of NeoVim Terminal Editor
+2. **[Sublime](Sublime)** - Setup of Sublime Text Editor
+3. **[VS Code](VS-Code)** - Setup of Visual Studio Code
+4. **[IntelliJ](IntelliJ)** - Setup of JetBrains IntelliJ IDEA
+5. **[Insomnia](Insomnia)** - Setup of Kong Insomnia REST Client
