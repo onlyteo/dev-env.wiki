@@ -1,3 +1,7 @@
+🠈 **[Home](Home)**
+
+Setup of Git and related config.
+
 ## Git CLI
 
 ### 1. Install Git CLI
