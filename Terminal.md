@@ -13,7 +13,7 @@ A fast, lightweight and minimalistic Wayland terminal emulator.
 
 ### Install Foot
 ```shell
-# Debian, Ubuntu
+# Debian or Ubuntu
 sudo apt install -y foot
 
 # Arch Linux
@@ -45,7 +45,7 @@ Change `Exec=foot` to `Exec=env XCURSOR_SIZE=12 foot`
 
 ### Install Tmux
 ```shell
-# Debian, Ubuntu
+# Debian or Ubuntu
 sudo apt install -y tmux
 
 # Arch Linux
