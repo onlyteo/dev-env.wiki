@@ -1,4 +1,3 @@
-# Shell Utilities
 Utilities and tools for the shell.
 
 🠈 **[Home](Home)**
