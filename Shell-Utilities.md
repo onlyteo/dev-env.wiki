@@ -5,44 +5,27 @@ Utilities and tools for the shell.
 ## Common Utilities
 Ensure common utilities are installed:
 ```shell
+# Debian, Ubuntu
 sudo apt install -y tar bzip2 gzip gpg ssh vim zip unzip curl wget build-essential dkms net-tools ca-certificates apt-transport-https
 ```
 
 ## Advances Utilities
 Optionally install advanced utilities:
+
+### Install utilities
 ```shell
+# Debian, Ubuntu
 sudo apt install -y jq yq fx px bat autojump duf dust
 ```
 
-### jq
-jq is like sed for JSON data.
-
-### yq
-yq is like sed for YAML data.
-
-### fx
-JSON viewer and processor
-https://github.com/antonmedv/fx
-
-### px
-Alternative to the `ps`, `top` and `pstree` commands.
-https://github.com/walles/px
-
-### bat
-Alternative to the `cat` or `less` command.
-https://github.com/sharkdp/bat
-
-## autojump
-Alternative to the `cd` command.
-https://github.com/wting/autojump
-
-### duf
-Alternative to the `df` command.
-https://github.com/muesli/duf
-
-### dust
-Alternative to the `du` command.
-https://github.com/bootandy/dust
+* **jq** - like sed for JSON data
+* **yq** - like sed for YAML data
+* **fx** - JSON viewer and processor [https://github.com/antonmedv/fx](https://github.com/antonmedv/fx)
+* **px** - Alternative to the `ps`, `top` and `pstree` commands [https://github.com/walles/px](https://github.com/walles/px)
+* **bat** - Alternative to the `cat` or `less` command [https://github.com/sharkdp/bat](https://github.com/sharkdp/bat)
+* **autojump** - Alternative to the `cd` command [https://github.com/wting/autojump](https://github.com/wting/autojump)
+* **duf** - Alternative to the `df` command [https://github.com/muesli/duf](https://github.com/muesli/duf)
+* **dust** - Alternative to the `du` command [https://github.com/bootandy/dust](https://github.com/bootandy/dust)
 
 ### eza
 Alternative to the `ls` command.
