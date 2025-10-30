@@ -29,7 +29,15 @@ cp /etc/xdg/foot/foot.ini ~/.config/foot/foot.ini
 ### If font size is too big or too small
 
 #### 1. Edit foot config file
-Uncomment and change size with setting `font=monospace:size=12`
+Uncomment and change config values:
+```shell
+# Set font type and size
+font=monospace:size=12
+
+# Set background transparency
+[colors]
+alpha=0.9
+```
 
 ### If mouse pointer is huge
 
