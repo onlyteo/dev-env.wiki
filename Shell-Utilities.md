@@ -1,6 +1,6 @@
-Utilities and tools for the shell.
-
 🠈 **[Home](Home)**
+
+Utilities and tools for the shell.
 
 ## Common Utilities
 Ensure common utilities are installed:
