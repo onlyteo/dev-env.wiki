@@ -6,7 +6,20 @@ Setup of Git and related config.
 
 ### 1. Install Git CLI
 ```shell
+# Debian or Ubuntu
 sudo apt install -y git
+
+# Arch Linux
+sudo pacman -S git
+
+# RHEL or Centos
+yum install -y git
+
+# Fedora
+sudo dnf install -y git
+
+# openSUSE
+sudo zypper in git
 ```
 
 ### 2. Content of .gitconfig
