@@ -13,7 +13,6 @@
 
 ### Editors and IDEs
 * **[NeoVim](NeoVim)**
-* **[Sublime](Sublime)**
 * **[VS Code](VS-Code)**
 * **[IntelliJ](IntelliJ)**
 * **[Insomnia](Insomnia)**
