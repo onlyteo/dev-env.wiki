@@ -36,7 +36,7 @@ set -g mouse on
 # List of plugins
 set -g @plugin 'tmux-plugins/tpm'
 set -g @plugin 'tmux-plugins/tmux-sensible'
-set -g @plugin 'dracula/tmux'
+set -g @plugin 'dracula/tmux' '~/.tmux/plugins/dracula'
 
 # Dracula theme setup
 set -g @dracula-plugins "cpu-usage ram-usage"
