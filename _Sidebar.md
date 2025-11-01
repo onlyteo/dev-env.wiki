@@ -4,6 +4,7 @@
 * **[Terminal](Terminal)**
 * **[Terminal Font](Terminal-Font)**
 * **[ZSH](ZSH)**
+* **[tmux](tmux)**
 
 ### Development runtimes
 * **[SDKMan](SDKMan)**
