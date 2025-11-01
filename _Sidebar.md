@@ -1,19 +1,19 @@
 ### Shell and terminal
-1. **[Shell Utilities](Shell-Utilities)** - Setup of useful shell utilities and tools
-2. **[Git](Git)** - Setup of Git and related config
-3. **[Terminal](Terminal)** - Setup of alternative terminal
-4. **[Terminal Font](Terminal-Font)** - Setup of custom terminal font
-5. **[ZSH](ZSH)** - Setup of the ZSH shell
+* **[Shell Utilities](Shell-Utilities)** - Setup of useful shell utilities and tools
+* **[Git](Git)** - Setup of Git and related config
+* **[Terminal](Terminal)** - Setup of alternative terminal
+* **[Terminal Font](Terminal-Font)** - Setup of custom terminal font
+* **[ZSH](ZSH)** - Setup of the ZSH shell
 
 ### Development runtimes
-1. **[SDKMan](SDKMan)** - Setup of SDKMan together with Java, Maven, Gradle etc
-2. **[NVM](NVM)** - Setup of Node Version Manager together with Node, NPM, Yarn etc
-3. **[Docker](Docker)** - Setup of Docker and Docker Compose
-4. **[Kubernetes Utilities](Kubernetes-Utilities)** - Setup of Kubernetes utilities
+* **[SDKMan](SDKMan)** - Setup of SDKMan together with Java, Maven, Gradle etc
+* **[NVM](NVM)** - Setup of Node Version Manager together with Node, NPM, Yarn etc
+* **[Docker](Docker)** - Setup of Docker and Docker Compose
+* **[Kubernetes Utilities](Kubernetes-Utilities)** - Setup of Kubernetes utilities
 
 ### Editors and IDEs
-1. **[NeoVim](NeoVim)** - Setup of NeoVim Terminal Editor
-2. **[Sublime](Sublime)** - Setup of Sublime Text Editor
-3. **[VS Code](VS-Code)** - Setup of Visual Studio Code
-4. **[IntelliJ](IntelliJ)** - Setup of JetBrains IntelliJ IDEA
-5. **[Insomnia](Insomnia)** - Setup of Kong Insomnia REST Client
+* **[NeoVim](NeoVim)** - Setup of NeoVim Terminal Editor
+* **[Sublime](Sublime)** - Setup of Sublime Text Editor
+* **[VS Code](VS-Code)** - Setup of Visual Studio Code
+* **[IntelliJ](IntelliJ)** - Setup of JetBrains IntelliJ IDEA
+* **[Insomnia](Insomnia)** - Setup of Kong Insomnia REST Client
