@@ -16,15 +16,13 @@ sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.
 
 ### 3. Add custom theme
 ```shell
-cd ~/.oh-my-zsh/custom/themes
-git clone https://github.com/dracula/zsh.git
+git clone https://github.com/dracula/zsh.git ~/.oh-my-zsh/custom/themes
 ```
 
 ### 4. Add custom plugins
 ```shell
-cd ~/.oh-my-zsh/custom/plugins
-git clone https://github.com/zsh-users/zsh-autosuggestions.git
-git clone https://github.com/zsh-users/zsh-syntax-highlighting.git
+git clone https://github.com/zsh-users/zsh-autosuggestions.git ~/.oh-my-zsh/custom/plugins
+git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ~/.oh-my-zsh/custom/plugins
 ```
 
 ### 5. Modify ZSH config
