@@ -7,6 +7,7 @@ These pages contain recipes for installing and configuring development tools in 
 3. **[Terminal](Terminal)** - Setup of alternative terminal
 4. **[Terminal Font](Terminal-Font)** - Setup of custom terminal font
 5. **[ZSH](ZSH)** - Setup of the ZSH shell
+6. **[tmux](tmux)** - Setup of the tmux terminal multiplexer
 
 ## Development runtimes
 1. **[SDKMan](SDKMan)** - Setup of SDKMan together with Java, Maven, Gradle etc
