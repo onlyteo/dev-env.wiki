@@ -20,3 +20,12 @@ These pages contain recipes for installing and configuring development tools in 
 2. **[VS Code](VS-Code)** - Setup of Visual Studio Code
 3. **[IntelliJ](IntelliJ)** - Setup of JetBrains IntelliJ IDEA
 4. **[Insomnia](Insomnia)** - Setup of Kong Insomnia REST Client
+
+## Inspiration
+For some of the setup I took inspiration from some videos and web pages.
+
+### Tmux
+  * [typecraft - Tmux for Newbs](https://typecraft.dev/education/courses/tmux-for-newbs)
+### NeoVim
+  * [typecraft - Neovim for Newbs](https://typecraft.dev/neovim-for-newbs)
+
