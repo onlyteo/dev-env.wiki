@@ -2,9 +2,9 @@
 
 Setup of the tmux terminal multiplexer and related config.
 
-## tmux Setup
+## Tmux Setup
 
-### 1. Install tmux
+### 1. Install Tmux
 ```shell
 sudo apt install tmux
 ```
@@ -15,7 +15,7 @@ mkdir -p ~/.tmux/plugins
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ```
 
-### 3. Add tmux configuration file `~/.tmux.conf`
+### 3. Add Tmux configuration file `~/.tmux.conf`
 ```shell
 # Bind C-r to reload this config file
 unbind r
@@ -41,11 +41,11 @@ set -g @plugin 'dracula/tmux'
 # Dracula theme setup
 set -g @dracula-plugins "cpu-usage ram-usage"
 
-# Initialize TMUX plugin manager (keep this line at the very bottom of tmux.conf)
+# Initialize Tmus Plugin Manager (keep this line at the very bottom of tmux.conf)
 run '~/.tmux/plugins/tpm/tpm'
 ```
 
-### 4. Install tmux plugins with the following key combinations
+### 4. Install Tmux plugins with the following key combinations
 ```shell
 Ctrl-b Shift-i
 ```
