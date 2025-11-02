@@ -1,8 +1,8 @@
 ### Shell and terminal
 * **[Shell Utilities](Shell-Utilities)**
 * **[Git](Git)**
+* **[Nerd Font](Nerd-Font)**
 * **[Terminal](Terminal)**
-* **[Terminal Font](Terminal-Font)**
 * **[ZSH](ZSH)**
 * **[Tmux](Tmux)**
 
