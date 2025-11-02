@@ -26,7 +26,16 @@ git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ~/.oh-my-zsh/
 ```
 
 ### 5. Modify ZSH config
-Set `ZSH_THEME="zsh/dracula"` in `~/.zshrc`.
+Update ZSH theme in `~/.zshrc`.
+```shell
+ZSH_THEME="zsh/dracula"
+
+DRACULA_ARROW_ICON=" > "
+DRACULA_DISPLAY_CONTEXT=1
+DRACULA_DISPLAY_FULL_CWD=1
+DRACULA_DISPLAY_TIME=1
+DRACULA_TIME_FORMAT="%T"
+```
 
 Update ZSH plugins in `~/.zshrc`.
 ```shell
