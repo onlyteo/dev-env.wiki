@@ -4,8 +4,8 @@ These pages contain recipes for installing and configuring development tools in 
 ## Shell and terminal
 1. **[Shell Utilities](Shell-Utilities)** - Setup of useful shell utilities and tools
 2. **[Git](Git)** - Setup of Git and related config
-3. **[Terminal](Terminal)** - Setup of alternative terminal
-4. **[Terminal Font](Terminal-Font)** - Setup of custom terminal font
+3. **[Nerd Font](Nerd-Font)** - Setup of Nerd Font
+4. **[Terminal](Terminal)** - Setup of alternative terminal
 5. **[ZSH](ZSH)** - Setup of the ZSH shell
 6. **[Tmux](Tmux)** - Setup of the Tmux terminal multiplexer
 
