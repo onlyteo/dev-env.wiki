@@ -71,21 +71,21 @@ zypper install tmux
 
 ### Add Tmux Plugin Manager
 ```shell
-git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
+git clone https://github.com/tmux-plugins/tpm ~/.config/tmux/plugins/tpm
 ```
 
 ### Create user specific config file
 
 #### 1. Create new file
 ```shell
-touch ~/.tmux.conf
+touch ~/.config/tmux/tmux.conf
 ```
 
 #### 2. Add config values
 ```shell
 # Bind C-r to reload this config file
 unbind r
-bind r source-file ~/.tmux.conf \; display "Tmux config reloaded!"
+bind r source-file ~/.config/tmux/tmux.conf \; display "Tmux config reloaded!"
 
 unbind h
 unbind v
@@ -107,7 +107,7 @@ set -g @plugin 'dracula/tmux'
 set -g @dracula-plugins "cpu-usage ram-usage"
 
 # Initialize TMUX plugin manager (keep this line at the very bottom of tmux.conf)
-run '~/.tmux/plugins/tpm/tpm'
+run '~/.config/tmux/plugins/tpm/tpm'
 ```
 
 #### 3. Start tmux and install plugins
