@@ -32,3 +32,8 @@ git sparse-checkout add .config/nvim/
 This requires that the repository has been cloned into the home directory and sparse checkout enabled.
 
 See [Git](Git) for details.
+
+## Links
+* [https://github.com/nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
+* [https://github.com/nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter)
+* [https://github.com/christoomey/vim-tmux-navigator](https://github.com/christoomey/vim-tmux-navigator)
