@@ -11,15 +11,15 @@ sudo apt install tmux
 
 ### 2. Install the Tmux Plugin Manager
 ```shell
-mkdir -p ~/.tmux/plugins
-git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
+mkdir -p ~/.config/tmux/plugins
+git clone https://github.com/tmux-plugins/tpm ~/.config/tmux/plugins/tpm
 ```
 
-### 3. Add Tmux configuration file `~/.tmux.conf`
+### 3. Add Tmux configuration file `~/.config/tmux/tmux.conf`
 ```shell
 # Bind C-r to reload this config file
 unbind r
-bind r source-file ~/.tmux.conf \; display "Tmux config reloaded!"
+bind r source-file ~/.config/tmux/tmux.conf \; display "Tmux config reloaded!"
 
 unbind h
 unbind v
@@ -42,7 +42,7 @@ set -g @plugin 'dracula/tmux'
 set -g @dracula-plugins "cpu-usage ram-usage"
 
 # Initialize Tmus Plugin Manager (keep this line at the very bottom of tmux.conf)
-run '~/.tmux/plugins/tpm/tpm'
+run '~/.config/tmux/plugins/tpm/tpm'
 ```
 
 ### 4. Install Tmux plugins with the following key combinations
