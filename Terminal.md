@@ -23,9 +23,14 @@ sudo pacman -S foot
 ### Sparse checkout repository
 Do sparse checkout of the foot specific config from this repository.
 
+To enable sparse checkout for the repository. Only need to be done once.
 ```shell
 cd ~
 git clone --no-checkout git@github.com:onlyteo/dev-env.git .
+```
+
+```shell
+cd ~
 git sparse-checkout init --cone
 git sparse-checkout add .config/foot/
 git sparse-checkout add .config/tmux/
