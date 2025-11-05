@@ -22,10 +22,10 @@ sudo pacman -S foot
 
 ### Sparse checkout repository
 
-To enable sparse checkout for the repository. Only need to be done once.
+Do a sparse clone of this repository. Only need to be done once.
 ```shell
 cd ~
-git clone --no-checkout git@github.com:onlyteo/dev-env.git .
+git clone --filter=blob:none --sparse git@github.com:onlyteo/dev-env.git .
 ```
 
 Do sparse checkout of the foot specific config from this repository. 
