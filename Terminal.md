@@ -34,7 +34,6 @@ cd ~
 git sparse-checkout add .config/foot/
 git sparse-checkout add .config/tmux/
 git sparse-checkout add .config/nvim/
-git checkout
 ```
 
 Alternatively, copy the default `foot.ini` file into you user specific settings.
