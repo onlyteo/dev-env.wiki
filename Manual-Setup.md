@@ -1,6 +1,6 @@
 🠈 **[Home](Home)**
 
-These pages contain recipes for manually installing and configuring development tools in your Linux environment.
+These pages contain recipes for manually installing and configuring your development environment on your Linux system.
 
 ## Shell and terminal
 1. **[Shell Utilities](Shell-Utilities)** - Setup of useful shell utilities and tools
