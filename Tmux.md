@@ -25,7 +25,13 @@ mkdir -p ~/.config/tmux/plugins
 git clone https://github.com/tmux-plugins/tpm ~/.config/tmux/plugins/tpm
 ```
 
-### 4. Install Tmux plugins with the following key combinations
+### 4. Install Tmux plugins
+Start Tmux using the command:
+```shell
+tmux
+```
+
+Install plugins with the key combination:
 ```shell
 Ctrl-b Shift-i
 ```
