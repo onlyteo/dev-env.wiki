@@ -39,9 +39,11 @@ mkdir ~/.config/foot
 cp /etc/xdg/foot/foot.ini ~/.config/foot/foot.ini
 ```
 
-### If font size is too big or too small
+### Troubleshooting
 
-#### 1. Edit foot config file
+#### If font size is too big or too small
+
+##### 1. Edit foot config file
 Uncomment and change config values:
 ```shell
 # Set font type and size
@@ -52,12 +54,12 @@ font=JetBrainsMono Nerd Font:size=12
 alpha=0.9
 ```
 
-### If mouse pointer is huge
+#### If mouse pointer is huge
 
-#### 1. Make user specific launch icon
+##### 1. Make user specific launch icon
 ```shell
 cp /usr/share/applications/org.codeberg.dnkl.foot.desktop ~/.local/share/applications
 ```
 
-#### 2. Edit launch icon
+##### 2. Edit launch icon
 Change `Exec=foot` to `Exec=env XCURSOR_SIZE=12 foot`
