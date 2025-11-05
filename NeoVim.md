@@ -30,4 +30,5 @@ git sparse-checkout add .config/nvim/
 ```
 
 This requires that the repository has been cloned into the home directory and sparse checkout enabled.
+
 See [Git](Git) for details.
