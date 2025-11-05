@@ -18,8 +18,8 @@ Optionally install advanced utilities.
 sudo apt install -y jq yq fx px bat fzf autojump duf dust
 ```
 
-* **jq** - like sed for JSON data
-* **yq** - like sed for YAML data
+* **jq** - like `sed` for JSON data
+* **yq** - like `sed` for YAML data
 * **fx** - JSON viewer and processor [https://github.com/antonmedv/fx](https://github.com/antonmedv/fx)
 * **px** - Alternative to the `ps`, `top` and `pstree` commands [https://github.com/walles/px](https://github.com/walles/px)
 * **bat** - Alternative to the `cat` or `less` command [https://github.com/sharkdp/bat](https://github.com/sharkdp/bat)
