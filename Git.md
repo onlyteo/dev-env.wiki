@@ -23,10 +23,14 @@ sudo zypper in git
 ```
 
 ### 2. Git CLI config files
-Fetch the files from this from this repository by doing a sparse clone.
+Perform a sparse checkout of this repository into your home directory.
 ```shell
 cd ~
-git clone --filter=blob:none --sparse git@github.com:onlyteo/dev-env.git .
+git init
+git remote add origin git@github.com:onlyteo/dev-env.git
+git fetch origin
+git sparse-checkout init --cone
+git checkout -t origin/main
 ```
 
 This will only fetch the files in the root of the repository, like `.gitconfig`, `.gitignore_global` etc.
