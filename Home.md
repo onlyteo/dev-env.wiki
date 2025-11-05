@@ -3,7 +3,7 @@ These pages contain recipes for installing and configuring development tools in 
 
 ## Manual setup
 Step by step recipes for setting up your development environment.
-[Manual setup](Manual-setup)
+* [Manual setup](Manual-setup)
 
 ## Semi-automatic setup
 
