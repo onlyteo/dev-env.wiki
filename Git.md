@@ -22,49 +22,17 @@ sudo dnf install -y git
 sudo zypper in git
 ```
 
-### 2. Content of .gitconfig
-```ini
-[user]
-    name = Teo
-    email = onlyteo@live.com
-[alias]
-    a = add
-    aa = add --all
-    co = checkout
-    cob = checkout -b
-    ci = commit
-    cia = commit --amend
-    cian = commit --amend --no-edit
-    cim = commit -m
-    cl = clone
-    br = branch
-    bru = branch -u origin/\"$(git rev-parse --abbrev-ref HEAD)\"
-    st = status
-    sts = status -s
-    nice = log --all --graph --decorate --oneline
-    lol = log --all --graph --decorate --date=format:\"%Y-%m-%d %H:%M:%S\" --pretty=format:\"%C(yellow)%h%Creset %C(auto)%d%Creset %s %C(cyan)[%an <%ae> (%cn <%ce>) %cd]%Creset\" --abbrev-commit
-    undo = checkout -- .
-    unstage = reset --
-[core]
-    autocrlf = input
-    longpaths = true
-    excludesfile = ~/.gitignore_global
-[push]
-    default = simple
-    autoSetupRemote = true
-[fetch]
-    prune = true
-```
-### 3. Content of .gitignore_global
+### 2. Git CLI config files
+Fetch the files from this from this repository by doing a sparse clone.
 ```shell
-application-onlyteo*.yml
-docker-compose.onlyteo.yml
-logback-onlyteo.xml
+cd ~
+git clone --filter=blob:none --sparse git@github.com:onlyteo/dev-env.git .
 ```
 
+This will only fetch the files in the root of the repository, like `.gitconfig`, `.gitignore_global` etc.
+
 ## Git Delta
-Diff tool for Git.
-https://github.com/dandavison/delta
+Diff tool for Git [https://github.com/dandavison/delta](https://github.com/dandavison/delta).
 
 ### 1. Install
 ```shell
