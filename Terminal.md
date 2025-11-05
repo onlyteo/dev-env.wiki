@@ -11,7 +11,7 @@ Choose whatever terminal emulator you like, i.e.:
 ## Setup Foot terminal
 A fast, lightweight and minimalistic Wayland terminal emulator.
 
-### Install Foot
+### 1. Install Foot
 ```shell
 # Debian or Ubuntu
 sudo apt install -y foot
@@ -20,21 +20,15 @@ sudo apt install -y foot
 sudo pacman -S foot
 ```
 
-### Sparse checkout repository
-
-Do a sparse clone of this repository. Only need to be done once.
-```shell
-cd ~
-git clone --filter=blob:none --sparse git@github.com:onlyteo/dev-env.git .
-```
-
+### 2. Fetch config files
 Do sparse checkout of the foot specific config from this repository. 
 ```shell
 cd ~
 git sparse-checkout add .config/foot/
-git sparse-checkout add .config/tmux/
-git sparse-checkout add .config/nvim/
 ```
+This requires that the repository has been cloned into the home directory and sparse checkout enabled.
+
+See [Git](Git) for details.
 
 Alternatively, copy the default `foot.ini` file into you user specific settings.
 ```shell
@@ -42,11 +36,11 @@ mkdir ~/.config/foot
 cp /etc/xdg/foot/foot.ini ~/.config/foot/foot.ini
 ```
 
-### Troubleshooting
+## Troubleshooting
 
-#### If font size is too big or too small
+### If font size is too big or too small
 
-##### 1. Edit foot config file
+#### 1. Edit foot config file
 Uncomment and change config values:
 ```shell
 # Set font type and size
@@ -57,12 +51,12 @@ font=JetBrainsMono Nerd Font:size=12
 alpha=0.9
 ```
 
-#### If mouse pointer is huge
+### If mouse pointer is huge
 
-##### 1. Make user specific launch icon
+#### 1. Make user specific launch icon
 ```shell
 cp /usr/share/applications/org.codeberg.dnkl.foot.desktop ~/.local/share/applications
 ```
 
-##### 2. Edit launch icon
+#### 2. Edit launch icon
 Change `Exec=foot` to `Exec=env XCURSOR_SIZE=12 foot`
