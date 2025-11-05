@@ -1,3 +1,5 @@
+🠈 **[Home](Home)**
+
 These pages contain recipes for manually installing and configuring development tools in your Linux environment.
 
 ## Shell and terminal
