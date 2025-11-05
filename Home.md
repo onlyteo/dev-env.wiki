@@ -7,7 +7,7 @@ Step-by-step recipes for manually setting up your development environment.
 
 ## Semi-automatic setup
 Step-by-step recipes for semi-automatically setting up your development environment.
-* [Semi-automatic setup](Semi-automatic-setup)
+* [Semi-automatic setup](Semi‐automatic-setup)
 
 ## Inspiration
 For some of the setup I took inspiration from some videos and web pages.
