@@ -22,7 +22,7 @@ sudo dnf install -y git
 sudo zypper in git
 ```
 
-### 2. Git CLI config files
+### 2. Fetch config files
 Perform a sparse checkout of this repository into your home directory.
 ```shell
 cd ~
