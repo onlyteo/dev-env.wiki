@@ -20,7 +20,20 @@ sudo apt install -y foot
 sudo pacman -S foot
 ```
 
-### Make user specific config file
+### Sparse checkout repository
+Do sparse checkout of the foot specific config from this repository.
+
+```shell
+cd ~
+git clone --no-checkout git@github.com:onlyteo/dev-env.git .
+git sparse-checkout init --cone
+git sparse-checkout add .config/foot/
+git sparse-checkout add .config/tmux/
+git sparse-checkout add .config/nvim/
+git checkout
+```
+
+Alternatively, copy the default `foot.ini` file into you user specific settings.
 ```shell
 mkdir ~/.config/foot
 cp /etc/xdg/foot/foot.ini ~/.config/foot/foot.ini
