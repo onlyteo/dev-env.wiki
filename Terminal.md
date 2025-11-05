@@ -32,7 +32,7 @@ cp /etc/xdg/foot/foot.ini ~/.config/foot/foot.ini
 Uncomment and change config values:
 ```shell
 # Set font type and size
-font=monospace:size=12
+font=JetBrainsMono Nerd Font:size=12
 
 # Set background transparency
 [colors]
