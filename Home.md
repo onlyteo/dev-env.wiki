@@ -25,6 +25,9 @@ These pages contain recipes for manually installing and configuring your develop
 ## Inspiration
 For some of the setup I took inspiration from some videos and web pages.
 
+### General
+* [typecraft - dotfiles](https://github.com/typecraft-dev/dotfiles)
+
 ### Tmux
   * [typecraft - Tmux for Newbs](https://typecraft.dev/education/courses/tmux-for-newbs)
 ### NeoVim
