@@ -58,7 +58,6 @@ sudo apt install -y git-delta
 
 ### 1. Add APT repo
 ```shell
-export K8S_VERSION=v1.31
 curl -fsSL https://cli.github.com/packages/githubcli-archive-keyring.gpg | sudo gpg --dearmor -o /etc/apt/trusted.gpg.d/github-cli.gpg
 echo "deb [arch=amd64 signed-by=/etc/apt/trusted.gpg.d/github-cli.gpg] https://cli.github.com/packages stable main" | sudo tee /etc/apt/sources.list.d/github-cli.list > /dev/null
 sudo chmod 644 /etc/apt/trusted.gpg.d/github-cli.gpg /etc/apt/sources.list.d/github-cli.list
