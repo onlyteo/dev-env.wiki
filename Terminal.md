@@ -31,7 +31,6 @@ git clone --filter=blob:none --sparse git@github.com:onlyteo/dev-env.git .
 Do sparse checkout of the foot specific config from this repository. 
 ```shell
 cd ~
-git sparse-checkout init --cone
 git sparse-checkout add .config/foot/
 git sparse-checkout add .config/tmux/
 git sparse-checkout add .config/nvim/
