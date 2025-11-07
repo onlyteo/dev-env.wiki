@@ -2,9 +2,9 @@
 
 Setup of Git and related config.
 
-## Git CLI
+## 1. Git CLI
 
-### 1. Install Git CLI
+### 1.1. Install Git CLI
 ```shell
 # Debian or Ubuntu
 sudo apt install -y git
@@ -13,7 +13,7 @@ sudo apt install -y git
 sudo pacman -S git
 ```
 
-### 2. Fetch config files
+### 1.2. Fetch config files
 Perform a sparse checkout of this repository into your home directory.
 ```shell
 cd ~
@@ -26,10 +26,10 @@ git checkout -t origin/main
 
 This will only fetch the files in the root of the repository, like `.gitconfig`, `.gitignore_global` etc.
 
-## Git Delta
+## 2. Git Delta
 Diff tool for Git [https://github.com/dandavison/delta](https://github.com/dandavison/delta).
 
-### 1. Install
+### 2.1. Install
 ```shell
 # Debian or Ubuntu
 sudo apt install -y git-delta
@@ -38,7 +38,7 @@ sudo apt install -y git-delta
 sudo pacman -S git-delta
 ```
 
-### 2. Update .gitconfig
+### 2.2. Update .gitconfig
 ```ini
 [core]
     pager = delta
@@ -53,16 +53,16 @@ sudo pacman -S git-delta
     conflictstyle = zdiff3
 ```
 
-## GitHub CLI
+## 3. GitHub CLI
 
-### 1. Add APT repo
+### 3.1. Add APT repo
 ```shell
 curl -fsSL https://cli.github.com/packages/githubcli-archive-keyring.gpg | sudo gpg --dearmor -o /etc/apt/trusted.gpg.d/github-cli.gpg
 echo "deb [arch=amd64 signed-by=/etc/apt/trusted.gpg.d/github-cli.gpg] https://cli.github.com/packages stable main" | sudo tee /etc/apt/sources.list.d/github-cli.list > /dev/null
 sudo chmod 644 /etc/apt/trusted.gpg.d/github-cli.gpg /etc/apt/sources.list.d/github-cli.list
 ```
 
-### 2. Install GitHub CLI
+### 3.2. Install GitHub CLI
 ```shell
 sudo apt update
 sudo apt install -y gh
