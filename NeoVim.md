@@ -24,7 +24,7 @@ This requires that the repository has been cloned into the home directory and sp
 
 See [Git](Git) for details.
 
-## Links
+## 2. Links
 * [https://github.com/nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
 * [https://github.com/nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter)
 * [https://github.com/christoomey/vim-tmux-navigator](https://github.com/christoomey/vim-tmux-navigator)
