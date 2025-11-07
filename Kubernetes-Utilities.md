@@ -1,6 +1,6 @@
 🠈 **[Home](Home)**
 
-## 1. Setup K8S utilities
+## 1. K8S CLI
 https://kubernetes.io/docs/tasks/tools/install-kubectl-linux
 
 #### 1.1. Add APT Repo
