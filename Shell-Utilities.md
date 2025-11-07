@@ -33,16 +33,16 @@ sudo pacman -S jq yq fx bat fzf eza
 * **eza** - Alternative to the `ls` command [https://github.com/eza-community/eza](https://github.com/eza-community/eza)
 
 
-#### eza on Debian/Ubuntu
+#### 2.1 eza on Debian/Ubuntu
 
-##### 1. Add APT repo
+##### 2.1.1 Add APT repo
 ```shell
 curl -fsSL https://raw.githubusercontent.com/eza-community/eza/main/deb.asc | sudo gpg --dearmor -o /etc/apt/trusted.gpg.d/gierens.gpg
 echo "deb [signed-by=/etc/apt/trusted.gpg.d/gierens.gpg] http://deb.gierens.de stable main" | sudo tee /etc/apt/sources.list.d/gierens.list > /dev/null
 sudo chmod 644 /etc/apt/trusted.gpg.d/gierens.gpg /etc/apt/sources.list.d/gierens.list
 ```
 
-##### 2. Install eza
+##### 2.1.2 Install eza
 ```shell
 sudo apt update
 sudo apt install -y eza
