@@ -14,18 +14,18 @@ sudo apt install zsh
 sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
 ```
 
-### 3. Add custom theme
+#### 2.1. Add custom theme
 ```shell
 git clone https://github.com/dracula/zsh.git ~/.oh-my-zsh/custom/themes
 ```
 
-### 4. Add custom plugins
+### 2.2. Add custom plugins
 ```shell
 git clone https://github.com/zsh-users/zsh-autosuggestions.git ~/.oh-my-zsh/custom/plugins
 git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ~/.oh-my-zsh/custom/plugins
 ```
 
-### 5. Modify ZSH config
+### 2.3. Modify ZSH config
 Update ZSH theme in `~/.zshrc`.
 ```shell
 ZSH_THEME="zsh/dracula"
