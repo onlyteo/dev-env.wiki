@@ -1,7 +1,7 @@
 🠈 **[Home](Home)**
+Setup custom Nerd Font.
 
 ## 1. Custom font
-Setup custom Nerd Font.
 
 ### 1.1. Download your favorite Nerd Font
 Download you favorite Nerd Font from [https://www.nerdfonts.com](https://www.nerdfonts.com).
