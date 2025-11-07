@@ -18,13 +18,13 @@ Optionally install advanced utilities.
 sudo apt install -y jq yq px bat fzf
 
 # Arch Linux
-sudo pacman -S jq yq fx px_ptop bat fzf eza
+sudo pacman -S jq yq fx bat fzf eza
 ```
 
 * **jq** - like `sed` for JSON data
 * **yq** - like `sed` for YAML data
 * **fx** - JSON viewer and processor [https://github.com/antonmedv/fx](https://github.com/antonmedv/fx) - NO APT PACKAGE
-* **px** - Alternative to the `ps`, `top` and `pstree` commands [https://github.com/walles/px](https://github.com/walles/px)
+* **px** - Alternative to the `ps`, `top` and `pstree` commands [https://github.com/walles/px](https://github.com/walles/px) - NO PACMAN PACKAGE
 * **bat** - Alternative to the `cat` or `less` command [https://github.com/sharkdp/bat](https://github.com/sharkdp/bat)
 * **fzf** - Fuzzy search alternative to the `find` command [https://github.com/junegunn/fzf](https://github.com/junegunn/fzf)
 * **eza** - Alternative to the `ls` command [https://github.com/eza-community/eza](https://github.com/eza-community/eza)
