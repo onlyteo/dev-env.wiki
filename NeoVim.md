@@ -2,9 +2,9 @@
 
 Setup the NeoVim terminal editor.
 
-## Setup NeoVim
+## 1. Setup NeoVim
 
-### 1. Install NeoVim
+### 1.1. Install NeoVim
 ```shell
 # Debian or Ubuntu
 sudo apt install -y neovim
@@ -13,7 +13,7 @@ sudo apt install -y neovim
 sudo pacman -S neovim
 ```
 
-### 2. Fetch config files
+### 1.2. Fetch config files
 Do sparse checkout of the NeoVim specific config from this repository.
 ```shell
 cd ~
