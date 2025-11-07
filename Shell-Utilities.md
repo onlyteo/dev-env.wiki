@@ -9,6 +9,9 @@ Ensure that common utilities and present.
 ```shell
 # Debian, Ubuntu
 sudo apt install -y tar bzip2 gzip gpg ssh vim zip unzip curl wget build-essential dkms net-tools ca-certificates apt-transport-https
+
+# Arch Linux
+sudo pacman -S tar bzip2 gzip gnupg openssh vim zip unzip curl wget base-devel net-tools ca-certificates
 ```
 
 ### 2. Install advanced utilities
