@@ -11,15 +11,6 @@ sudo apt install -y neovim
 
 # Arch Linux
 sudo pacman -S neovim
-
-# RHEL or Centos
-yum install -y neovim
-
-# Fedora
-sudo dnf install -y neovim
-
-# openSUSE
-sudo zypper in neovim
 ```
 
 ### 2. Fetch config files
