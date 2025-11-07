@@ -8,10 +8,10 @@ Choose whatever terminal emulator you like, i.e.:
 * Kitty - [https://sw.kovidgoyal.net/kitty](https://sw.kovidgoyal.net/kitty)
 * Alacritty - [https://alacritty.org](https://alacritty.org)
 
-## Setup Foot terminal
+## 1. Setup Foot terminal
 A fast, lightweight and minimalistic Wayland terminal emulator.
 
-### 1. Install Foot
+### 1.1. Install Foot
 ```shell
 # Debian or Ubuntu
 sudo apt install -y foot
@@ -20,7 +20,7 @@ sudo apt install -y foot
 sudo pacman -S foot
 ```
 
-### 2. Fetch config files
+### 1.2. Fetch config files
 Do sparse checkout of the foot specific config from this repository. 
 ```shell
 cd ~
@@ -36,11 +36,11 @@ mkdir ~/.config/foot
 cp /etc/xdg/foot/foot.ini ~/.config/foot/foot.ini
 ```
 
-## Troubleshooting
+## 2. Troubleshooting
 
-### If font size is too big or too small
+### 2.1. If font size is too big or too small
 
-#### 1. Edit foot config file
+#### 2.1.1. Edit foot config file
 Uncomment and change config values:
 ```shell
 # Set font type and size
@@ -51,12 +51,12 @@ font=JetBrainsMono Nerd Font:size=12
 alpha=0.9
 ```
 
-### If mouse pointer is huge
+### 2.2. If mouse pointer is huge
 
-#### 1. Make user specific launch icon
+#### 2.1.1. Make user specific launch icon
 ```shell
 cp /usr/share/applications/org.codeberg.dnkl.foot.desktop ~/.local/share/applications
 ```
 
-#### 2. Edit launch icon
+#### 2.1.2. Edit launch icon
 Change `Exec=foot` to `Exec=env XCURSOR_SIZE=12 foot`
