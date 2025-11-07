@@ -15,5 +15,5 @@
 ### Editors and IDEs
 * **[NeoVim](NeoVim)**
 * **[VS Code](VS-Code)**
-* **[IntelliJ](IntelliJ)**
+* **[JetBrains IntelliJ](JetBrains-IntelliJ)**
 * **[Kong Insomnia](Kong-Insomnia)**
