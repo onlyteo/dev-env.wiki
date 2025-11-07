@@ -16,4 +16,4 @@
 * **[NeoVim](NeoVim)**
 * **[VS Code](VS-Code)**
 * **[IntelliJ](IntelliJ)**
-* **[Insomnia](Insomnia)**
+* **[Kong Insomnia](Kong-Insomnia)**
