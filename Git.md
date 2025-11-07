@@ -11,15 +11,6 @@ sudo apt install -y git
 
 # Arch Linux
 sudo pacman -S git
-
-# RHEL or Centos
-yum install -y git
-
-# Fedora
-sudo dnf install -y git
-
-# openSUSE
-sudo zypper in git
 ```
 
 ### 2. Fetch config files
@@ -40,7 +31,11 @@ Diff tool for Git [https://github.com/dandavison/delta](https://github.com/danda
 
 ### 1. Install
 ```shell
+# Debian or Ubuntu
 sudo apt install -y git-delta
+
+# Arch Linux
+sudo pacman -S git-delta
 ```
 
 ### 2. Update .gitconfig
