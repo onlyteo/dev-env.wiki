@@ -19,6 +19,7 @@ These pages contain recipes for manually installing and configuring your develop
 
 ## Editors and IDEs
 1. **[NeoVim](NeoVim)** - Setup of NeoVim Terminal Editor
+   1. **[NeoVim Cheatsheet](NeoVim-Cheatsheet)** - NeoVim keys and commands
 2. **[VS Code](VS-Code)** - Setup of Visual Studio Code
 3. **[IntelliJ](IntelliJ)** - Setup of JetBrains IntelliJ IDEA
 4. **[Insomnia](Insomnia)** - Setup of Kong Insomnia REST Client
