@@ -25,6 +25,8 @@
 | --- | --- |
 | `Ctrl s` + `Shift h` | Split into two panes horizontally |
 | `Ctrl s` + `Shift v` | Split into two panes vertically |
+| `Ctrl` + `hjkl` | Move between panes |
+| `Ctrl` + `←↓↑→` | Move between panes |
 | `Ctrl s` + `hjkl` | Move between panes |
 | `Ctrl s` + `←↓↑→` | Move between panes |
 | `Ctrl s` + `HJKL` | Resize panes |
