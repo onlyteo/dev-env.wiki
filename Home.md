@@ -9,6 +9,7 @@ These pages contain recipes for manually installing and configuring your develop
 4. **[Terminal](Terminal)** - Setup of alternative terminal
 5. **[ZSH](ZSH)** - Setup of the ZSH shell
 6. **[Tmux](Tmux)** - Setup of the Tmux terminal multiplexer
+  6.1 **[Tmux Cheatsheet](Tmux-Cheatsheet)** - Tmux keys and commands
 
 ## Development runtimes
 1. **[SDKMan](SDKMan)** - Setup of SDKMan together with Java, Maven, Gradle etc
