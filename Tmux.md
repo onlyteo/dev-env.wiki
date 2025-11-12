@@ -9,15 +9,13 @@ Setup of the tmux terminal multiplexer and related config.
 sudo apt install tmux
 ```
 
-### 2. Fetch config files
-Do sparse checkout of the tmux specific config from this repository. 
+### 2. Symlink config files
+Symlink the tmux specific config from this repository into the home directory. 
 ```shell
-cd ~
-git sparse-checkout add .config/tmux/
+cd ~/.config
+ln -s ./onlyteo/dev-env/tmux
 ```
-This requires that the repository has been cloned into the home directory and sparse checkout enabled.
-
-See [Git](Git) for details.
+This requires that this repository has been cloned into the home directory at `~/.config/onlyteo/dev-env`.
 
 ### 3. Install the Tmux Plugin Manager
 ```shell
