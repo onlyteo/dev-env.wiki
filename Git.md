@@ -14,7 +14,7 @@ sudo pacman -S git
 ```
 
 ### 1.2. Symlink config files
-Symlink git config files into home directory.
+Symlink git config files from this repository.
 ```shell
 cd ~
 ln -s .config/onlyteo/dev-env/.gitconfig
