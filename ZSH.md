@@ -16,7 +16,7 @@ sh -c "$(curl -fsSL https://raw.github.com/ohmyzsh/ohmyzsh/master/tools/install.
 
 #### 2.1. Add custom theme
 ```shell
-git clone https://github.com/dracula/zsh.git ~/.oh-my-zsh/custom/themes
+git clone https://github.com/dracula/zsh.git ~/.oh-my-zsh/custom/themes/dracula
 ```
 
 #### 2.2. Add custom plugins
