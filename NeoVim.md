@@ -13,12 +13,13 @@ sudo apt install -y neovim
 sudo pacman -S neovim
 ```
 
-### 1.2. Fetch config files
-Do sparse checkout of the NeoVim specific config from this repository.
+### 1.2. Symlink config files
+Symlink the NeoVim specific config from this repository.
 ```shell
-cd ~
-git sparse-checkout add .config/nvim/
+cd ~/.config
+ln -s ./onlyteo/dev-env/nvim
 ```
+This requires that this repository has been cloned into the home directory at `~/.config/onlyteo/dev-env`.
 
 This requires that the repository has been cloned into the home directory and sparse checkout enabled.
 
