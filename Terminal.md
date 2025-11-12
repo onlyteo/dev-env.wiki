@@ -26,7 +26,7 @@ Symlink the foot specific config from this repository to the home directory.
 cd ~/.config
 ln -s ./onlyteo/dev-env/foot
 ```
-This requires that this repository has been cloned into the home directory at ~/.config/onlyteo/dev-env.
+This requires that this repository has been cloned into the home directory at `~/.config/onlyteo/dev-env`.
 
 ## 2. Troubleshooting
 
