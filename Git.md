@@ -13,18 +13,13 @@ sudo apt install -y git
 sudo pacman -S git
 ```
 
-### 1.2. Fetch config files
-Perform a sparse checkout of this repository into your home directory.
+### 1.2. Symlink config files
+Symlink git config files into home directory.
 ```shell
 cd ~
-git init
-git remote add origin git@github.com:onlyteo/dev-env.git
-git fetch origin
-git sparse-checkout init --cone
-git checkout -t origin/main
+ln -s .config/onlyteo/dev-env/.gitconfig
+ln -s .config/onlyteo/dev-env/.gitignore_global
 ```
-
-This will only fetch the files in the root of the repository, like `.gitconfig`, `.gitignore_global` etc.
 
 ## 2. Git Delta
 Diff tool for Git [https://github.com/dandavison/delta](https://github.com/dandavison/delta).
