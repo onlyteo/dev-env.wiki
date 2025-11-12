@@ -20,21 +20,13 @@ sudo apt install -y foot
 sudo pacman -S foot
 ```
 
-### 1.2. Fetch config files
-Do sparse checkout of the foot specific config from this repository. 
+### 1.2. Symlink config files
+Symlink the foot specific config from this repository to the home directory. 
 ```shell
-cd ~
-git sparse-checkout add .config/foot/
+cd ~/.config
+ln -s ./onlyteo/dev-env/foot
 ```
-This requires that the repository has been cloned into the home directory and sparse checkout enabled.
-
-See [Git](Git) for details.
-
-Alternatively, copy the default `foot.ini` file into you user specific settings.
-```shell
-mkdir ~/.config/foot
-cp /etc/xdg/foot/foot.ini ~/.config/foot/foot.ini
-```
+This requires that this repository has been cloned into the home directory at ~/.config/onlyteo/dev-env.
 
 ## 2. Troubleshooting
 
