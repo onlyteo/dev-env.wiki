@@ -20,6 +20,7 @@ cd ~
 ln -s .config/onlyteo/dev-env/.gitconfig
 ln -s .config/onlyteo/dev-env/.gitignore_global
 ```
+This requires that this repository has been cloned into the home directory at `~/.config/onlyteo/dev-env`.
 
 ## 2. Git Delta
 Diff tool for Git [https://github.com/dandavison/delta](https://github.com/dandavison/delta).
