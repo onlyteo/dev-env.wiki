@@ -2,6 +2,10 @@
 
 These pages contain recipes for manually installing and configuring your development environment on your Linux system.
 
+## Clone this repository
+Many of the steps below requires that this repository is cloned into your home folder.
+* `git clone git@github.com:onlyteo/dev-env.git ~/.config/onlyteo/dev-env`
+
 ## Shell and terminal
 1. **[Shell Utilities](Shell-Utilities)** - Setup of useful shell utilities and tools
 2. **[Git](Git)** - Setup of Git and related config
