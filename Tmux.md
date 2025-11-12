@@ -10,7 +10,7 @@ sudo apt install tmux
 ```
 
 ### 2. Symlink config files
-Symlink the tmux specific config from this repository into the home directory. 
+Symlink the tmux specific config from this repository. 
 ```shell
 cd ~/.config
 ln -s ./onlyteo/dev-env/tmux
