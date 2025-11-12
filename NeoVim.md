@@ -21,10 +21,6 @@ ln -s ./onlyteo/dev-env/nvim
 ```
 This requires that this repository has been cloned into the home directory at `~/.config/onlyteo/dev-env`.
 
-This requires that the repository has been cloned into the home directory and sparse checkout enabled.
-
-See [Git](Git) for details.
-
 ## 2. Links
 * [https://github.com/nvim-neo-tree/neo-tree.nvim](https://github.com/nvim-neo-tree/neo-tree.nvim)
 * [https://github.com/nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter)
