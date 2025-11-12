@@ -21,7 +21,7 @@ sudo pacman -S foot
 ```
 
 ### 1.2. Symlink config files
-Symlink the foot specific config from this repository to the home directory. 
+Symlink the foot specific config from this repository. 
 ```shell
 cd ~/.config
 ln -s ./onlyteo/dev-env/foot
